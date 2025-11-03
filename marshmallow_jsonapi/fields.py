@@ -8,7 +8,7 @@ from marshmallow.fields import Field
 
 # Make core fields importable from marshmallow_jsonapi
 from marshmallow.fields import *  # noqa
-from marshmallow.base import SchemaABC
+from marshmallow.schema import Schema as SchemaABC
 from marshmallow.utils import is_collection, missing as missing_, get_value
 
 from .utils import resolve_params
